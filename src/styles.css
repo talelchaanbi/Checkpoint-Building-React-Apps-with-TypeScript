@@ -1,0 +1,89 @@
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  margin: 0;
+  padding: 0;
+}
+
+:root{
+  --bg: #0f1724;
+  --card: #0b1220;
+  --muted: #9aa4b2;
+  --accent: #6ee7b7;
+  --accent-2: #60a5fa;
+  --text: #e6eef6;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background: linear-gradient(180deg, #071126 0%, #071026 60%);
+  color: var(--text);
+}
+
+.app{
+  min-height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+}
+
+.card{
+  background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+  border: 1px solid rgba(255,255,255,0.04);
+  box-shadow: 0 6px 24px rgba(2,6,23,0.6);
+  border-radius: 12px;
+  width: 100%;
+  max-width: 640px;
+  padding: 28px;
+}
+
+.title{
+  margin: 0 0 16px 0;
+  font-size: 1.6rem;
+  letter-spacing: -0.02em;
+}
+
+.greeting{
+  margin-bottom: 16px;
+}
+
+.greeting-text{
+  display: inline-block;
+  font-size: 1.1rem;
+  color: var(--accent-2);
+}
+
+.counter{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.counter-value{
+  margin: 0;
+  color: var(--muted);
+}
+
+.btn{
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  border: none;
+  color: rgba(3,7,18,0.95);
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: 0 6px 16px rgba(96,165,250,0.12);
+  transition: transform 120ms ease, box-shadow 120ms ease, opacity 120ms;
+}
+
+.btn:hover{ transform: translateY(-2px); }
+.btn:active{ transform: translateY(0); opacity: 0.95; }
+
+@media (max-width: 480px){
+  .card{ padding: 18px; }
+  .title{ font-size: 1.25rem }
+  .counter{ flex-direction: column; align-items: flex-start; }
+}
